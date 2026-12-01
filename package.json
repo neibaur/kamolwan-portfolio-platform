@@ -20,7 +20,7 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.4",
     "@tailwindcss/typography": "^0.5.20",
-    "markdownlint-cli": "^0.50.0",
+    "markdownlint-cli": "^0.50.1",
     "prettier": "^3.9.10",
     "tailwindcss": "^4.3.4"
   },
