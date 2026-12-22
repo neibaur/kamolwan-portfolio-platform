@@ -21,7 +21,7 @@
     "@tailwindcss/cli": "^4.3.4",
     "@tailwindcss/typography": "^0.5.20",
     "markdownlint-cli": "^0.50.1",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.4"
   },
   "pnpm": {
